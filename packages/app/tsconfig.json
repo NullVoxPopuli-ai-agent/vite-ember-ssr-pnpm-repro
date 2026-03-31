@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noEmit": true,
+    "allowJs": true,
+    "declaration": false,
+    "skipLibCheck": true,
+    "allowImportingTsExtensions": true,
+    "types": ["ember-source/types", "vite/client"]
+  },
+  "include": ["app"]
+}
